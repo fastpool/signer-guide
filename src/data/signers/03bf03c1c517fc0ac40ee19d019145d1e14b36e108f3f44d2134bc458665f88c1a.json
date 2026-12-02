@@ -7,13 +7,13 @@
     {
       "cycle": 149,
       "ustx": {
-        "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs": "20912584223325"
+        "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs": "26146124223325"
       },
-      "memberCount": 19,
+      "memberCount": 21,
       "membersAddUp": true,
       "walks": 0,
-      "walkedAt": "2026-12-01T07:00:48.427Z",
-      "walkedUstx": "20912584223325",
+      "walkedAt": "2026-12-02T04:38:51.725Z",
+      "walkedUstx": "26146124223325",
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
@@ -23,7 +23,7 @@
           "1": "465425303325",
           "2": "1336920000",
           "3": "13764611000000",
-          "4": "6681211000000"
+          "4": "11914751000000"
         }
       }
     },
@@ -187,5 +187,5 @@
     }
   ],
   "currentCycle": 148,
-  "generatedAt": "2026-12-01T07:00:48.624Z"
+  "generatedAt": "2026-12-02T04:38:51.987Z"
 }

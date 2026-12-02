@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:59:55.858Z",
+  "generatedAt": "2026-12-02T04:38:10.805Z",
   "cycle": 148,
   "standardisedWith": "clarinet 3.26.0",
   "signers": [
@@ -507,9 +507,9 @@
         "evidence": "(var-set pending-fees-cycle (+ cycle FEE_ACTIVATION_DELAY_CYCLES))"
       },
       "feeExemption": null,
-      "undistributedSats": "0",
-      "unclaimedFromPoxSats": "1745733",
-      "unclaimedFromCycle": 147,
+      "undistributedSats": "1809",
+      "unclaimedFromPoxSats": "576953",
+      "unclaimedFromCycle": 148,
       "earnedFeesSats": "0",
       "evidence": {
         "bitcoinRewards": null,
