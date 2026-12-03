@@ -8,14 +8,14 @@
     {
       "cycle": 149,
       "ustx": {
-        "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-sbtc-signer": "56815777875",
-        "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer": "1058361468430"
+        "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-sbtc-signer": "56948174910",
+        "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer": "1125853462831"
       },
-      "memberCount": 40,
+      "memberCount": 41,
       "membersAddUp": true,
       "walks": 0,
-      "walkedAt": "2026-12-01T07:00:48.427Z",
-      "walkedUstx": "1115177246305",
+      "walkedAt": "2026-12-03T05:12:37.262Z",
+      "walkedUstx": "1182801637741",
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
@@ -160,5 +160,5 @@
     }
   ],
   "currentCycle": 148,
-  "generatedAt": "2026-12-02T04:38:51.879Z"
+  "generatedAt": "2026-12-03T05:12:37.373Z"
 }

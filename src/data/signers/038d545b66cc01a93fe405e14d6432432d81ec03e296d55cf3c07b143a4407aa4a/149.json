@@ -28,6 +28,16 @@
       "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer"
     },
     {
+      "staker": "SP13GNQGSSM97DAXDJ3SNDB7JRZRNJ012TXSH7G8V",
+      "ustx": "84843686248",
+      "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer"
+    },
+    {
+      "staker": "SPEFWDTXMFQQD9QZV9W6H0VEJDMPRC4S6CTQPMPA",
+      "ustx": "65171875213",
+      "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer"
+    },
+    {
       "staker": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.keepgoing-safe",
       "ustx": "60329800000",
       "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer"
@@ -35,11 +45,6 @@
     {
       "staker": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.consistency-safe",
       "ustx": "60203000000",
-      "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer"
-    },
-    {
-      "staker": "SPEFWDTXMFQQD9QZV9W6H0VEJDMPRC4S6CTQPMPA",
-      "ustx": "53004877912",
       "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer"
     },
     {
@@ -51,11 +56,6 @@
       "staker": "SP3A4CP63QJB1R0EJR3TJ1PN16FC5HVJSPT77C8C0",
       "ustx": "42025933179",
       "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-sbtc-signer"
-    },
-    {
-      "staker": "SP13GNQGSSM97DAXDJ3SNDB7JRZRNJ012TXSH7G8V",
-      "ustx": "29518689148",
-      "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer"
     },
     {
       "staker": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.persevere-safe",
@@ -170,6 +170,11 @@
     {
       "staker": "SPZSQNQF9SM88N00K4XYV05ZAZRACC748T78P5P3",
       "ustx": "191043652",
+      "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-sbtc-signer"
+    },
+    {
+      "staker": "SP2JR6VJWZJ5H5G5S4GR2ZK1FGGAJJPS1Y3QMZA1R",
+      "ustx": "132397035",
       "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-sbtc-signer"
     },
     {
