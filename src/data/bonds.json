@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T04:28:04.536Z",
+  "generatedAt": "2026-12-05T14:30:13.717Z",
   "cycle": 148,
-  "burnHeight": 978834,
+  "burnHeight": 978892,
   "firstBondPeriodCycle": 141,
   "gapCycles": 2,
   "lengthCycles": 12,
@@ -132,7 +132,7 @@
     "unlockCycle": 161,
     "startBurnHeight": 978950,
     "started": false,
-    "registrationClosed": false,
+    "registrationClosed": true,
     "setUp": true,
     "targetRate": 300,
     "stxValueRatio": "238295",
