@@ -14,6 +14,8 @@
       "walks": 0,
       "walkedAt": "2026-12-06T04:04:27.672Z",
       "walkedUstx": "26146124223325",
+      "eventsWalked": true,
+      "membersFrom": "events",
       "fileFinal": false,
       "cycleFinal": false,
       "bondUstx": {
@@ -23,9 +25,7 @@
           "3": "13764611000000",
           "4": "11914751000000"
         }
-      },
-      "eventsWalked": true,
-      "membersFrom": "events"
+      }
     },
     {
       "cycle": 149,
@@ -210,5 +210,5 @@
     }
   ],
   "currentCycle": 149,
-  "generatedAt": "2026-12-06T04:04:27.894Z"
+  "generatedAt": "2026-12-06T13:40:43.864Z"
 }

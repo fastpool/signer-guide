@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:02:45.817Z",
+  "generatedAt": "2026-12-06T13:40:05.934Z",
   "cycle": 149,
   "standardisedWith": "clarinet 3.26.0",
   "signers": [
@@ -24,9 +24,9 @@
       "feeChangeNotice": null,
       "feeExemption": null,
       "undistributedSats": "0",
-      "unclaimedFromPoxSats": "1259485",
-      "unclaimedFromCycle": 148,
-      "earnedFeesSats": "57606",
+      "unclaimedFromPoxSats": "0",
+      "unclaimedFromCycle": 149,
+      "earnedFeesSats": "120580",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr (get pox-addr pox-addr)))",
         "openToAnyone": null,
@@ -384,8 +384,8 @@
       "feeChangeNotice": null,
       "feeExemption": null,
       "undistributedSats": "0",
-      "unclaimedFromPoxSats": "9646304",
-      "unclaimedFromCycle": 148,
+      "unclaimedFromPoxSats": "0",
+      "unclaimedFromCycle": 149,
       "earnedFeesSats": "0",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr (get pox-addr pox-addr)))",
@@ -567,9 +567,9 @@
       "maxFeeBips": null,
       "feeChangeNotice": null,
       "feeExemption": null,
-      "undistributedSats": "115",
-      "unclaimedFromPoxSats": "445113",
-      "unclaimedFromCycle": 148,
+      "undistributedSats": "121",
+      "unclaimedFromPoxSats": "0",
+      "unclaimedFromCycle": 149,
       "earnedFeesSats": "0",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr (get pox-addr pox-addr)))",
@@ -1623,10 +1623,10 @@
       "maxFeeBips": null,
       "feeChangeNotice": null,
       "feeExemption": null,
-      "undistributedSats": "10927562",
+      "undistributedSats": "3184",
       "unclaimedFromPoxSats": "0",
       "unclaimedFromCycle": 149,
-      "earnedFeesSats": "798112",
+      "earnedFeesSats": "1338588",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr (get pox-addr pox-addr)))",
         "openToAnyone": null,
@@ -1653,10 +1653,10 @@
       "maxFeeBips": null,
       "feeChangeNotice": null,
       "feeExemption": null,
-      "undistributedSats": "25951744",
+      "undistributedSats": "2603",
       "unclaimedFromPoxSats": "0",
       "unclaimedFromCycle": 149,
-      "earnedFeesSats": "130662",
+      "earnedFeesSats": "1414737",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr (get pox-addr pox-addr)))",
         "openToAnyone": null,
@@ -1751,10 +1751,10 @@
         "evidence": "(var-set pending-fees-cycle (+ cycle FEE_ACTIVATION_DELAY_CYCLES))"
       },
       "feeExemption": null,
-      "undistributedSats": "2191",
-      "unclaimedFromPoxSats": "46860937",
-      "unclaimedFromCycle": 148,
-      "earnedFeesSats": "1929317",
+      "undistributedSats": "2386",
+      "unclaimedFromPoxSats": "0",
+      "unclaimedFromCycle": 149,
+      "earnedFeesSats": "4038380",
       "evidence": {
         "bitcoinRewards": null,
         "openToAnyone": null,
@@ -1812,8 +1812,8 @@
       "feeChangeNotice": null,
       "feeExemption": null,
       "undistributedSats": "0",
-      "unclaimedFromPoxSats": "1229907",
-      "unclaimedFromCycle": 148,
+      "unclaimedFromPoxSats": "0",
+      "unclaimedFromCycle": 149,
       "earnedFeesSats": "0",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr (get pox-addr pox-addr)))",
@@ -1893,8 +1893,8 @@
         "evidence": "(if (is-og staker) u0 (var-get fee-bips))"
       },
       "undistributedSats": null,
-      "unclaimedFromPoxSats": "666495",
-      "unclaimedFromCycle": 148,
+      "unclaimedFromPoxSats": "0",
+      "unclaimedFromCycle": 149,
       "earnedFeesSats": "1440",
       "evidence": {
         "bitcoinRewards": null,
