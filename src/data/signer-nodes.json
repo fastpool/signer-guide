@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T22:25:15.387Z",
-  "cycle": 148,
+  "generatedAt": "2026-12-06T04:04:23.286Z",
+  "cycle": 149,
   "blocks": 50,
   "slots": 4000,
-  "ustxPerSlot": "130732740484",
-  "stackedUstx": "522980982437574",
-  "seatedUstx": "522930961937574",
+  "ustxPerSlot": "127757929755",
+  "stackedUstx": "511081739520255",
+  "seatedUstx": "511031719020255",
   "nodes": [
     {
       "signerKey": "02fcf9e4c4bf998223095d849dcda17de147c4b50ab3751164c670aea956eba68d",
@@ -17,24 +17,24 @@
       ],
       "ourUstx": "90379290000000",
       "seat": {
-        "weight": 691,
-        "weightPercent": 17.275,
+        "weight": 707,
+        "weightPercent": 17.675,
         "stackedUstx": "90379290000000",
         "signerAddress": "SP2JFFY0M2BT42DVHMJ42BKXY41HAEX6MX5TRP1KB"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:49:52.871Z"
+        "observedAt": "2026-12-06T03:59:17.590Z"
       },
       "behaviour": {
         "participationRate": 0.98,
-        "degradationRate": 0.18,
+        "degradationRate": 0.12,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 41,
-        "rejectedCount": 8,
-        "preCommitRate": 0.84
+        "acceptedCount": 42,
+        "rejectedCount": 7,
+        "preCommitRate": 0.86
       }
     },
     {
@@ -45,26 +45,26 @@
       "groups": [
         "Fast Pool"
       ],
-      "ourUstx": "74490307774849",
+      "ourUstx": "74189740702775",
       "seat": {
-        "weight": 570,
-        "weightPercent": 14.249999999999998,
-        "stackedUstx": "74490307774849",
+        "weight": 581,
+        "weightPercent": 14.524999999999999,
+        "stackedUstx": "74189740702775",
         "signerAddress": "SP0D0P5KKX29BD0JZXZAV9V3XAK3GVNS189NAA3M"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:10.825Z"
+        "observedAt": "2026-12-06T03:59:14.577Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "participationRate": 1,
+        "degradationRate": 0,
+        "signedCount": 50,
+        "missedCount": 0,
+        "acceptedCount": 48,
+        "rejectedCount": 2,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -77,22 +77,22 @@
       ],
       "ourUstx": "71276903000000",
       "seat": {
-        "weight": 545,
-        "weightPercent": 13.625000000000002,
+        "weight": 558,
+        "weightPercent": 13.950000000000001,
         "stackedUstx": "71276903000000",
         "signerAddress": "SP3TGC6RWCBSSKV60VE6BP8FRTJ0TY1WT73GZB0A1"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:03.702Z"
+        "observedAt": "2026-12-06T03:59:15.140Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -105,24 +105,24 @@
       "groups": [
         "Stacking DAO"
       ],
-      "ourUstx": "51471424310404",
+      "ourUstx": "51552721512759",
       "seat": {
-        "weight": 394,
-        "weightPercent": 9.85,
-        "stackedUstx": "51471424310404",
+        "weight": 403,
+        "weightPercent": 10.075000000000001,
+        "stackedUstx": "51552721512759",
         "signerAddress": "SP2JMM827KCXPB931MGKVJ5GVF3K4VDCBMW5CJ0ES"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:49:55.037Z"
+        "observedAt": "2026-12-06T03:59:12.027Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -137,54 +137,24 @@
         "Xverse",
         "Stacking DAO"
       ],
-      "ourUstx": "26972846513977",
+      "ourUstx": "28421169738244",
       "seat": {
-        "weight": 206,
-        "weightPercent": 5.1499999999999995,
-        "stackedUstx": "26972846513977",
+        "weight": 222,
+        "weightPercent": 5.55,
+        "stackedUstx": "28421169738244",
         "signerAddress": "SP1AD06G9EFPH75SPM6J30CN6M66S55FCE946W15Y"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:06.403Z"
+        "observedAt": "2026-12-06T03:59:16.964Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
-      }
-    },
-    {
-      "signerKey": "021acd08580abb387c45d44cc742fffe0f61c17db534331495a246f315a0d9404f",
-      "pools": [
-        "Xverse 1"
-      ],
-      "groups": [
-        "Xverse"
-      ],
-      "ourUstx": "24125115454324",
-      "seat": {
-        "weight": 184,
-        "weightPercent": 4.6,
-        "stackedUstx": "24125115454324",
-        "signerAddress": "SP17Q5XNNN7TXGRSMPBRFWW0XPMD7M93F7QK9TGHN"
-      },
-      "version": {
-        "local": 2,
-        "active": 2,
-        "observedAt": "2026-12-05T21:50:21.915Z"
-      },
-      "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 0.98
       }
@@ -197,17 +167,17 @@
       "groups": [
         "STX Lab"
       ],
-      "ourUstx": "22231363223325",
+      "ourUstx": "26146124223325",
       "seat": {
-        "weight": 170,
-        "weightPercent": 4.25,
-        "stackedUstx": "22231363223325",
+        "weight": 205,
+        "weightPercent": 5.125,
+        "stackedUstx": "26146124223325",
         "signerAddress": "SP1447EBGAKJ3VMD8AWFW3SS9972VXQXQX7PBNH39"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:00.367Z"
+        "observedAt": "2026-12-06T03:59:13.068Z"
       },
       "behaviour": {
         "participationRate": 0.96,
@@ -216,7 +186,37 @@
         "missedCount": 2,
         "acceptedCount": 48,
         "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "preCommitRate": 1
+      }
+    },
+    {
+      "signerKey": "021acd08580abb387c45d44cc742fffe0f61c17db534331495a246f315a0d9404f",
+      "pools": [
+        "Xverse 1"
+      ],
+      "groups": [
+        "Xverse"
+      ],
+      "ourUstx": "24189652329795",
+      "seat": {
+        "weight": 189,
+        "weightPercent": 4.725,
+        "stackedUstx": "24189652329795",
+        "signerAddress": "SP17Q5XNNN7TXGRSMPBRFWW0XPMD7M93F7QK9TGHN"
+      },
+      "version": {
+        "local": 2,
+        "active": 2,
+        "observedAt": "2026-12-06T03:59:15.140Z"
+      },
+      "behaviour": {
+        "participationRate": 0.94,
+        "degradationRate": 0.1,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 45,
+        "rejectedCount": 2,
+        "preCommitRate": 0.8
       }
     },
     {
@@ -227,24 +227,24 @@
       "groups": [
         "Xverse"
       ],
-      "ourUstx": "21814656608273",
+      "ourUstx": "22363081245663",
       "seat": {
-        "weight": 167,
-        "weightPercent": 4.175,
-        "stackedUstx": "21814656608273",
+        "weight": 175,
+        "weightPercent": 4.375,
+        "stackedUstx": "22363081245663",
         "signerAddress": "SP2B8KSBDY01RBDNXG7XPPXV9TPR4125CQ12Q7NK2"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:13.043Z"
+        "observedAt": "2026-12-06T03:59:12.027Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 0.98
       }
@@ -257,24 +257,24 @@
       "groups": [],
       "ourUstx": "19999987000000",
       "seat": {
-        "weight": 153,
-        "weightPercent": 3.8249999999999997,
+        "weight": 156,
+        "weightPercent": 3.9,
         "stackedUstx": "19999987000000",
         "signerAddress": "SP3HKV9VGWF5VSQ0VRMQRD9HW0KQ5DBGF4WKP9CRH"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:03.702Z"
+        "observedAt": "2026-12-06T03:59:15.831Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "preCommitRate": 1
       }
     },
     {
@@ -287,22 +287,22 @@
       ],
       "ourUstx": "15285714289999",
       "seat": {
-        "weight": 117,
-        "weightPercent": 2.9250000000000003,
+        "weight": 120,
+        "weightPercent": 3,
         "stackedUstx": "15285714289999",
         "signerAddress": "SP64KXDPRRQH2RYXQCGZJANTGVRQYYZ4H0JYS2NM"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:00.367Z"
+        "observedAt": "2026-12-06T03:59:14.577Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -317,8 +317,8 @@
       ],
       "ourUstx": "11499999999999",
       "seat": {
-        "weight": 88,
-        "weightPercent": 2.1999999999999997,
+        "weight": 90,
+        "weightPercent": 2.25,
         "stackedUstx": "11499999999999",
         "signerAddress": "SP3PQ79SSHWE3XDB6YEYQYJYM7X9AVWSXHYFSDHHK"
       },
@@ -343,22 +343,22 @@
       ],
       "ourUstx": "11499999999999",
       "seat": {
-        "weight": 88,
-        "weightPercent": 2.1999999999999997,
+        "weight": 90,
+        "weightPercent": 2.25,
         "stackedUstx": "11499999999999",
         "signerAddress": "SP893MPT9JFE2YHM05RW1MHW8C2BAKQM7ZABBJ61"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:49:58.625Z"
+        "observedAt": "2026-12-06T03:59:13.809Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -373,24 +373,24 @@
       ],
       "ourUstx": "11499999999999",
       "seat": {
-        "weight": 88,
-        "weightPercent": 2.1999999999999997,
+        "weight": 90,
+        "weightPercent": 2.25,
         "stackedUstx": "11499999999999",
         "signerAddress": "SP2PHDHWTRNNNHW3SFXWCAD1RADKMC1H6G03XG6QJ"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:03.702Z"
+        "observedAt": "2026-12-06T03:59:12.443Z"
       },
       "behaviour": {
         "participationRate": 0.98,
-        "degradationRate": 0.2,
+        "degradationRate": 0.12,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 40,
-        "rejectedCount": 9,
-        "preCommitRate": 0.8
+        "acceptedCount": 42,
+        "rejectedCount": 7,
+        "preCommitRate": 0.86
       }
     },
     {
@@ -403,78 +403,22 @@
       ],
       "ourUstx": "11499999999999",
       "seat": {
-        "weight": 88,
-        "weightPercent": 2.1999999999999997,
+        "weight": 90,
+        "weightPercent": 2.25,
         "stackedUstx": "11499999999999",
         "signerAddress": "SP19DB24QPDKRYEKNHYJBJ9R78KZC0R2V44GEBZ4D"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:00.367Z"
+        "observedAt": "2026-12-06T03:59:12.027Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
-      }
-    },
-    {
-      "signerKey": "03585c7041ce97cb01afc92b338f63d9f2afe737314126dd4594a7f16c7ab27a03",
-      "pools": [
-        "Hiro Contract"
-      ],
-      "groups": [],
-      "ourUstx": "9999999000000",
-      "seat": {
-        "weight": 76,
-        "weightPercent": 1.9,
-        "stackedUstx": "9999999000000",
-        "signerAddress": "SPRN8ANCZNQ091C1G71GCYTYP1SSKEM9VZ3GEHN4"
-      },
-      "version": {
-        "local": 2,
-        "active": 2,
-        "observedAt": "2026-12-05T21:49:54.991Z"
-      },
-      "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
-      }
-    },
-    {
-      "signerKey": "039262e5a8badd8e49eaa1808a675ad005f7b324bd677576fa670e43e73b166844",
-      "pools": [
-        "signer-manager"
-      ],
-      "groups": [],
-      "ourUstx": "7999900000000",
-      "seat": {
-        "weight": 61,
-        "weightPercent": 1.525,
-        "stackedUstx": "7999900000000",
-        "signerAddress": "SPG458W0V53AGA368SDFGMGT4WZFWV9AC1X6Q7P1"
-      },
-      "version": {
-        "local": 2,
-        "active": 2,
-        "observedAt": "2026-12-05T21:49:53.364Z"
-      },
-      "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -487,22 +431,22 @@
       "groups": [],
       "ourUstx": "6457323600000",
       "seat": {
-        "weight": 49,
-        "weightPercent": 1.225,
+        "weight": 50,
+        "weightPercent": 1.25,
         "stackedUstx": "6457323600000",
         "signerAddress": "SP2FNEFSNWFXJZJJQVW52T2T9SM99A5N2PXA8R3VA"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:00.438Z"
+        "observedAt": "2026-12-06T03:59:14.577Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -515,24 +459,24 @@
       "groups": [
         "Stacking DAO"
       ],
-      "ourUstx": "5795142403552",
+      "ourUstx": "5692459924832",
       "seat": {
         "weight": 44,
         "weightPercent": 1.0999999999999999,
-        "stackedUstx": "5795142403552",
+        "stackedUstx": "5692459924832",
         "signerAddress": "SPKD9G4NDNH1T0G23VD3EXZY42WPE27ZWCHW60HV"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:00.438Z"
+        "observedAt": "2026-12-06T03:59:15.140Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -545,22 +489,22 @@
       "groups": [],
       "ourUstx": "4049000000000",
       "seat": {
-        "weight": 31,
-        "weightPercent": 0.775,
+        "weight": 32,
+        "weightPercent": 0.8,
         "stackedUstx": "4049000000000",
         "signerAddress": "SP29QPET3W3CMS7QRY5RRJAYEJJBGKREM3WKSKWX3"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:49:58.625Z"
+        "observedAt": "2026-12-06T03:59:12.027Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -573,24 +517,24 @@
       "groups": [],
       "ourUstx": "3684770000000",
       "seat": {
-        "weight": 28,
-        "weightPercent": 0.7000000000000001,
+        "weight": 29,
+        "weightPercent": 0.7250000000000001,
         "stackedUstx": "3684770000000",
         "signerAddress": "SP3DTCCC2BZRF2Q3WB53BAR071Y7NYNT7SCD5SDZJ"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:06.403Z"
+        "observedAt": "2026-12-06T03:59:17.590Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "preCommitRate": 1
       }
     },
     {
@@ -610,7 +554,7 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:49:58.625Z"
+        "observedAt": "2026-12-06T03:59:10.673Z"
       },
       "behaviour": {
         "participationRate": 0.96,
@@ -619,7 +563,7 @@
         "missedCount": 2,
         "acceptedCount": 48,
         "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "preCommitRate": 1
       }
     },
     {
@@ -630,22 +574,50 @@
       "groups": [],
       "ourUstx": "2000000000000",
       "seat": {
-        "weight": 15,
-        "weightPercent": 0.375,
+        "weight": 16,
+        "weightPercent": 0.4,
         "stackedUstx": "2000000000000",
         "signerAddress": "SP2TCT1Z1YKSX5HAQPQJDFBBHNXRQP08SYN2MF3NX"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:03.560Z"
+        "observedAt": "2026-12-06T03:59:14.577Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
+        "rejectedCount": 0,
+        "preCommitRate": 1
+      }
+    },
+    {
+      "signerKey": "022150d4ea6dc60e75e162455553a92adea0a0f3000c192cc55d0bffed22c0a8e0",
+      "pools": [
+        "Assymetric Labs"
+      ],
+      "groups": [],
+      "ourUstx": "1612867212118",
+      "seat": {
+        "weight": 13,
+        "weightPercent": 0.325,
+        "stackedUstx": "1612867212118",
+        "signerAddress": "SP19YS2TFA742GVDDDX7ZG752MD09TBSR5Q4J95YG"
+      },
+      "version": {
+        "local": 2,
+        "active": 2,
+        "observedAt": "2026-12-06T03:59:15.140Z"
+      },
+      "behaviour": {
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -669,44 +641,45 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:00.438Z"
+        "observedAt": "2026-12-06T03:59:15.831Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.2,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 40,
-        "rejectedCount": 9,
-        "preCommitRate": 0.82
+        "participationRate": 1,
+        "degradationRate": 0.24,
+        "signedCount": 50,
+        "missedCount": 0,
+        "acceptedCount": 36,
+        "rejectedCount": 14,
+        "preCommitRate": 0.72
       }
     },
     {
-      "signerKey": "023f96d7650baa87d09beca7d024a14a3f84dada24de608d2221d81a967f82c368",
+      "signerKey": "038d545b66cc01a93fe405e14d6432432d81ec03e296d55cf3c07b143a4407aa4a",
       "pools": [
-        "Planbetter"
+        "Juice Pool Sbtc",
+        "STX Juice"
       ],
       "groups": [],
-      "ourUstx": "1214996180210",
+      "ourUstx": "1237802633241",
       "seat": {
-        "weight": 9,
-        "weightPercent": 0.22499999999999998,
-        "stackedUstx": "1214996180210",
-        "signerAddress": "SP1RWZD0G8Z8R6F94NF4F12KRA61BETFX2HSTYJ60"
+        "weight": 10,
+        "weightPercent": 0.25,
+        "stackedUstx": "1237802633241",
+        "signerAddress": "SP3C0VDGRRBFFAXV09KCE82HS82TVCEDHNHBT2EYC"
       },
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:03.560Z"
+        "observedAt": "2026-12-06T03:59:20.401Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "participationRate": 0.94,
+        "degradationRate": 0.52,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 24,
+        "rejectedCount": 23,
+        "preCommitRate": 0.8
       }
     },
     {
@@ -725,14 +698,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:00.367Z"
+        "observedAt": "2026-12-06T03:59:15.831Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -753,14 +726,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:03.702Z"
+        "observedAt": "2026-12-06T03:59:16.318Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -781,14 +754,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:06.403Z"
+        "observedAt": "2026-12-06T03:59:16.318Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -809,14 +782,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:00.438Z"
+        "observedAt": "2026-12-06T03:59:16.964Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -838,14 +811,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:06.363Z"
+        "observedAt": "2026-12-06T03:59:16.964Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -866,16 +839,44 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:49:58.625Z"
+        "observedAt": "2026-12-06T03:59:12.027Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
+      }
+    },
+    {
+      "signerKey": "023f96d7650baa87d09beca7d024a14a3f84dada24de608d2221d81a967f82c368",
+      "pools": [
+        "Planbetter"
+      ],
+      "groups": [],
+      "ourUstx": "1037358180210",
+      "seat": {
+        "weight": 8,
+        "weightPercent": 0.2,
+        "stackedUstx": "1037358180210",
+        "signerAddress": "SP1RWZD0G8Z8R6F94NF4F12KRA61BETFX2HSTYJ60"
+      },
+      "version": {
+        "local": 2,
+        "active": 2,
+        "observedAt": "2026-12-06T03:59:21.255Z"
+      },
+      "behaviour": {
+        "participationRate": 0.92,
+        "degradationRate": 0.12,
+        "signedCount": 46,
+        "missedCount": 4,
+        "acceptedCount": 44,
+        "rejectedCount": 2,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -894,14 +895,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:49:58.625Z"
+        "observedAt": "2026-12-06T03:59:11.539Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -922,14 +923,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:49:55.037Z"
+        "observedAt": "2026-12-06T03:59:09.670Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 48,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -950,45 +951,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:03.702Z"
+        "observedAt": "2026-12-06T03:59:13.809Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
-      }
-    },
-    {
-      "signerKey": "038d545b66cc01a93fe405e14d6432432d81ec03e296d55cf3c07b143a4407aa4a",
-      "pools": [
-        "Juice Pool Sbtc",
-        "STX Juice"
-      ],
-      "groups": [],
-      "ourUstx": "1113600939249",
-      "seat": {
-        "weight": 8,
-        "weightPercent": 0.2,
-        "stackedUstx": "1113600939249",
-        "signerAddress": "SP3C0VDGRRBFFAXV09KCE82HS82TVCEDHNHBT2EYC"
-      },
-      "version": {
-        "local": 2,
-        "active": 2,
-        "observedAt": "2026-12-05T21:50:06.403Z"
-      },
-      "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.48,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 26,
-        "rejectedCount": 23,
-        "preCommitRate": 0.7
       }
     },
     {
@@ -1007,42 +979,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:49:58.625Z"
+        "observedAt": "2026-12-06T03:59:14.577Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
-      }
-    },
-    {
-      "signerKey": "022150d4ea6dc60e75e162455553a92adea0a0f3000c192cc55d0bffed22c0a8e0",
-      "pools": [
-        "Assymetric Labs"
-      ],
-      "groups": [],
-      "ourUstx": "1112868212118",
-      "seat": {
-        "weight": 8,
-        "weightPercent": 0.2,
-        "stackedUstx": "1112868212118",
-        "signerAddress": "SP19YS2TFA742GVDDDX7ZG752MD09TBSR5Q4J95YG"
-      },
-      "version": {
-        "local": 2,
-        "active": 2,
-        "observedAt": "2026-12-05T21:50:00.438Z"
-      },
-      "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -1063,14 +1007,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:00.367Z"
+        "observedAt": "2026-12-06T03:59:18.099Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -1093,16 +1037,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:03.702Z"
+        "observedAt": "2026-12-06T03:59:16.318Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "preCommitRate": 0.84
       }
     },
     {
@@ -1121,14 +1065,14 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-05T21:50:06.363Z"
+        "observedAt": "2026-12-06T03:59:16.318Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
+        "participationRate": 0.94,
+        "degradationRate": 0.06,
+        "signedCount": 47,
+        "missedCount": 3,
+        "acceptedCount": 47,
         "rejectedCount": 0,
         "preCommitRate": 1
       }
@@ -1207,6 +1151,36 @@
       "ourUstx": "0",
       "seat": null,
       "version": null,
+      "behaviour": null
+    },
+    {
+      "signerKey": "039262e5a8badd8e49eaa1808a675ad005f7b324bd677576fa670e43e73b166844",
+      "pools": [
+        "signer-manager"
+      ],
+      "groups": [],
+      "ourUstx": "0",
+      "seat": null,
+      "version": {
+        "local": 2,
+        "active": 2,
+        "observedAt": "2026-12-06T00:34:54.536Z"
+      },
+      "behaviour": null
+    },
+    {
+      "signerKey": "03585c7041ce97cb01afc92b338f63d9f2afe737314126dd4594a7f16c7ab27a03",
+      "pools": [
+        "Hiro Contract"
+      ],
+      "groups": [],
+      "ourUstx": "0",
+      "seat": null,
+      "version": {
+        "local": 2,
+        "active": 2,
+        "observedAt": "2026-12-06T00:34:54.536Z"
+      },
       "behaviour": null
     },
     {

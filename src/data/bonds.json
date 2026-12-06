@@ -1,137 +1,16 @@
 {
-  "generatedAt": "2026-12-05T22:25:12.686Z",
-  "cycle": 148,
-  "burnHeight": 978933,
+  "generatedAt": "2026-12-06T04:04:20.656Z",
+  "cycle": 149,
+  "burnHeight": 978969,
   "firstBondPeriodCycle": 141,
   "gapCycles": 2,
   "lengthCycles": 12,
   "current": {
-    "bondIndex": 3,
-    "firstRewardCycle": 147,
-    "unlockCycle": 159,
-    "startBurnHeight": 974750,
-    "started": true,
-    "registrationClosed": true,
-    "setUp": true,
-    "targetRate": 300,
-    "stxValueRatio": "275260",
-    "minUstxRatio": 500,
-    "allowlistedSats": "100511350000",
-    "registeredSats": "100510940000",
-    "allowlistComplete": true,
-    "stakers": [
-      {
-        "staker": "SM2K48XNZ7ZSRVKKEMTMTXZ0VAJ2W3XZQF7Q9R6C1",
-        "maxSats": "69950050000",
-        "registeredSats": "69949950000",
-        "amountUstx": "9627226000000",
-        "isL1Lock": true,
-        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
-      },
-      {
-        "staker": "SM3KXCBRKNG6269PXCFVR4JVN2EA4SJCGTHW7ZCWC",
-        "maxSats": "25000000000",
-        "registeredSats": "25000000000",
-        "amountUstx": "3440751000000",
-        "isL1Lock": true,
-        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
-      },
-      {
-        "staker": "SM2G09GHGGW4WS2PSAET0BNJE4MMK871DNKP37KXX",
-        "maxSats": "5000000000",
-        "registeredSats": "5000000000",
-        "amountUstx": "688151000000",
-        "isL1Lock": true,
-        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
-      },
-      {
-        "staker": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.sbtc-bond-staker-v1-3",
-        "maxSats": "500000000",
-        "registeredSats": "499990000",
-        "amountUstx": "68815000003",
-        "isL1Lock": false,
-        "signer": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-1"
-      },
-      {
-        "staker": "SMTWAPKRSWQQ80Q9DMZNK2FA9YBXDB5XSF0BEWMY",
-        "maxSats": "50050000",
-        "registeredSats": "49950000",
-        "amountUstx": "6890000000",
-        "isL1Lock": true,
-        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
-      },
-      {
-        "staker": "SMHWF7JKWTDBTHC44TCDVVM3AWHKPNPZAANRQDWX",
-        "maxSats": "10000000",
-        "registeredSats": "10000000",
-        "amountUstx": "1377000000",
-        "isL1Lock": true,
-        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
-      },
-      {
-        "staker": "SM1KTCJ9BS2BD00RPWGD7SXR9P2K312RK8FWNKT9M",
-        "maxSats": "500000",
-        "registeredSats": "500000",
-        "amountUstx": "100000000",
-        "isL1Lock": true,
-        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
-      },
-      {
-        "staker": "SM1TDB705ZD2HTP98ZVRPGKH4RWSZ8D0RCWM75J7Z",
-        "maxSats": "500000",
-        "registeredSats": "500000",
-        "amountUstx": "100000000",
-        "isL1Lock": true,
-        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
-      },
-      {
-        "staker": "SM1W3KT1CD969BHPS3CCHZATMJHYPTZXJRA76RATX",
-        "maxSats": "50000",
-        "registeredSats": "50000",
-        "amountUstx": "8000000",
-        "isL1Lock": true,
-        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
-      },
-      {
-        "staker": "SM2J0Z9C4QW5X4DXBAPECM838Z04CJ0JW4WCTYHCB",
-        "maxSats": "50000",
-        "registeredSats": "0",
-        "amountUstx": null,
-        "isL1Lock": null,
-        "signer": null
-      },
-      {
-        "staker": "SM36N7NE5R4YV7G1PQF3GQPZEZ56M02CMVJJT7XRP",
-        "maxSats": "50000",
-        "registeredSats": "0",
-        "amountUstx": "8000000",
-        "isL1Lock": true,
-        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
-      },
-      {
-        "staker": "SM4EGRH1P6JCHJ6MQ2B87T2YMV7RHPVZWDNWHBDN",
-        "maxSats": "50000",
-        "registeredSats": "0",
-        "amountUstx": null,
-        "isL1Lock": null,
-        "signer": null
-      },
-      {
-        "staker": "SMDWNBMV74B17R2981PN6DWYYZENQD6NM7P84C2G",
-        "maxSats": "50000",
-        "registeredSats": "0",
-        "amountUstx": null,
-        "isL1Lock": null,
-        "signer": null
-      }
-    ]
-  },
-  "next": {
     "bondIndex": 4,
     "firstRewardCycle": 149,
     "unlockCycle": 161,
     "startBurnHeight": 978950,
-    "started": false,
+    "started": true,
     "registrationClosed": true,
     "setUp": true,
     "targetRate": 300,
@@ -182,5 +61,21 @@
         "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
       }
     ]
+  },
+  "next": {
+    "bondIndex": 5,
+    "firstRewardCycle": 151,
+    "unlockCycle": 163,
+    "startBurnHeight": 983150,
+    "started": false,
+    "registrationClosed": false,
+    "setUp": false,
+    "targetRate": null,
+    "stxValueRatio": null,
+    "minUstxRatio": null,
+    "allowlistedSats": "0",
+    "registeredSats": "0",
+    "allowlistComplete": true,
+    "stakers": []
   }
 }

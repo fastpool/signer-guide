@@ -5,6 +5,22 @@
   ],
   "cycles": [
     {
+      "cycle": 150,
+      "ustx": {
+        "SP1N3G8X1X2FTZFD5Y9MAT8KHE1FVBE2GPKAPVSSV.meria-signer-manager": "1000000000000"
+      },
+      "memberCount": 1,
+      "membersAddUp": true,
+      "walks": 0,
+      "walkedAt": "2026-12-06T04:04:27.672Z",
+      "walkedUstx": "1000000000000",
+      "fileFinal": false,
+      "cycleFinal": false,
+      "bondUstx": {},
+      "eventsWalked": true,
+      "membersFrom": "events"
+    },
+    {
       "cycle": 149,
       "ustx": {
         "SP1N3G8X1X2FTZFD5Y9MAT8KHE1FVBE2GPKAPVSSV.meria-signer-manager": "1000000000000"
@@ -17,7 +33,7 @@
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
-      "cycleFinal": false,
+      "cycleFinal": true,
       "bondUstx": {}
     },
     {
@@ -32,7 +48,7 @@
       "walkedUstx": "1000000000000",
       "eventsWalked": true,
       "membersFrom": "events",
-      "fileFinal": false,
+      "fileFinal": true,
       "cycleFinal": true,
       "bondUstx": {}
     },
@@ -149,6 +165,6 @@
       "bondUstx": {}
     }
   ],
-  "currentCycle": 148,
-  "generatedAt": "2026-12-05T22:25:19.572Z"
+  "currentCycle": 149,
+  "generatedAt": "2026-12-06T04:04:27.767Z"
 }

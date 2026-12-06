@@ -6,6 +6,23 @@
   ],
   "cycles": [
     {
+      "cycle": 150,
+      "ustx": {
+        "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.signer-manager-bond-4-v1": "0",
+        "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.signer-manager-bond-4-v2": "0"
+      },
+      "memberCount": 0,
+      "membersAddUp": true,
+      "walks": 0,
+      "walkedAt": "2026-12-06T04:04:27.672Z",
+      "walkedUstx": "0",
+      "fileFinal": false,
+      "cycleFinal": false,
+      "bondUstx": {},
+      "eventsWalked": true,
+      "membersFrom": "events"
+    },
+    {
       "cycle": 149,
       "ustx": {
         "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.signer-manager-bond-4-v1": "0",
@@ -19,7 +36,7 @@
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
-      "cycleFinal": false,
+      "cycleFinal": true,
       "bondUstx": {}
     },
     {
@@ -35,7 +52,7 @@
       "walkedUstx": "0",
       "eventsWalked": true,
       "membersFrom": "events",
-      "fileFinal": false,
+      "fileFinal": true,
       "cycleFinal": true,
       "bondUstx": {}
     },
@@ -159,6 +176,6 @@
       "bondUstx": {}
     }
   ],
-  "currentCycle": 148,
-  "generatedAt": "2026-12-05T22:25:19.957Z"
+  "currentCycle": 149,
+  "generatedAt": "2026-12-06T04:04:27.937Z"
 }
