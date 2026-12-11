@@ -284,6 +284,11 @@
       "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
     },
     {
+      "staker": "SPR5F2F47X20RMG71PT6092XW62Y5H2EPQYB345B",
+      "ustx": "75780000000",
+      "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
+    },
+    {
       "staker": "SP2M8SMWPSV95XYZB6SK7C4DVAM6CPF1CSNGW2RT7",
       "ustx": "72850000000",
       "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
@@ -301,11 +306,6 @@
     {
       "staker": "SP3DQTKT7V3SZVF8SGT1CG2JRAE93RYY9YB0HR8E5",
       "ustx": "67282258483",
-      "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
-    },
-    {
-      "staker": "SPR5F2F47X20RMG71PT6092XW62Y5H2EPQYB345B",
-      "ustx": "66100000000",
       "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
     },
     {
@@ -1409,11 +1409,6 @@
       "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
     },
     {
-      "staker": "SP3JNHA3TBKB991P6FY2MDWPJCYH2G5D8RZJ4R3W0",
-      "ustx": "1190000000",
-      "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
-    },
-    {
       "staker": "SP2HCMYPDN7P2A2BKJGV8BX9P22EYEHB02ARMBVPJ",
       "ustx": "1182600000",
       "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
@@ -1541,6 +1536,11 @@
     {
       "staker": "SP2SCX8BA153QKS6QV3B5JJJXN9ZWYPEZ3WDPG20S",
       "ustx": "797000000",
+      "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
+    },
+    {
+      "staker": "SP29DCK5B0R2TPG4PEGTWTX3ZMSHFDB641B41BD2C",
+      "ustx": "745000000",
       "contractId": "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager"
     },
     {
