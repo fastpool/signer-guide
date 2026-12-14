@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T14:34:17.897Z",
+  "generatedAt": "2026-12-14T05:44:48.049Z",
   "cycles": [
     {
       "cycle": 150,
-      "stakedUstx": "443820691516248",
+      "stakedUstx": "443887852343665",
       "bondUstx": "36607588970442",
       "signers": 33,
       "pools": 33,
@@ -19,11 +19,19 @@
       "bondUstx": "36607588970442",
       "signers": 38,
       "pools": 33,
-      "rewardsPerUstx": null,
-      "stxOnlyRewardsSats": null,
-      "bondRewardsSats": null,
-      "foundationRewardsSats": null,
-      "payouts": []
+      "rewardsPerUstx": "489902992040",
+      "stxOnlyRewardsSats": "232446305",
+      "bondRewardsSats": "166455379",
+      "foundationRewardsSats": "41019936",
+      "payouts": [
+        {
+          "burnHeight": 979999,
+          "firstOfCycle": true,
+          "rateSatsPer1000Stx": "489",
+          "stxPriceSats": "423",
+          "btcPriceUsd": 47313
+        }
+      ]
     },
     {
       "cycle": 148,

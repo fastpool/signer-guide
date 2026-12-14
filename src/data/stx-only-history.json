@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:04:15.405Z",
+  "generatedAt": "2026-12-14T05:44:41.673Z",
   "distributions": [
     {
       "cycle": 141,
@@ -160,6 +160,16 @@
       "rateSatsPer1000Stx": "629",
       "stxPriceSats": "436",
       "btcPriceUsd": 44195
+    },
+    {
+      "cycle": 149,
+      "distributionIndex": 298,
+      "firstOfCycle": true,
+      "burnHeight": 979999,
+      "cumulativeRewardsPerUstx": "489902992040",
+      "rateSatsPer1000Stx": "489",
+      "stxPriceSats": "423",
+      "btcPriceUsd": 47313
     }
   ]
 }
