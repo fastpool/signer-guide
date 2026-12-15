@@ -7,13 +7,13 @@
     {
       "cycle": 150,
       "ustx": {
-        "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager": "73447890237719"
+        "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager": "73313138622657"
       },
-      "memberCount": 411,
+      "memberCount": 409,
       "membersAddUp": true,
       "walks": 0,
-      "walkedAt": "2026-12-14T05:44:47.508Z",
-      "walkedUstx": "73447890237719",
+      "walkedAt": "2026-12-15T02:07:18.604Z",
+      "walkedUstx": "73313138622657",
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
@@ -198,5 +198,5 @@
     }
   ],
   "currentCycle": 149,
-  "generatedAt": "2026-12-14T05:44:47.815Z"
+  "generatedAt": "2026-12-15T02:07:18.940Z"
 }
