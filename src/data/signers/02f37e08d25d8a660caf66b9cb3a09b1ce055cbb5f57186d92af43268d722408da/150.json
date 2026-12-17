@@ -3,11 +3,6 @@
   "cycle": 150,
   "members": [
     {
-      "staker": "SPEXZRQCZC9V6RXY4DS6H0466593D26BW5QAZAS4",
-      "ustx": "4000000000000",
-      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
-    },
-    {
       "staker": "SP2DD4Z7QBZEW2Z70GQXWXRAXDVB0HD07JAJ5ZH27",
       "ustx": "898067000000",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
@@ -2516,6 +2511,11 @@
     {
       "staker": "SP7CP1QGW8TX59TY4TE2HZ50FWWVB701K6C5SJD4",
       "ustx": "2250000000",
+      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
+    },
+    {
+      "staker": "SP1DMC8C9DK2PM5QACBQ4HSW2PG6QVQATPQG7XQF6",
+      "ustx": "2230000000",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
     },
     {
