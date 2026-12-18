@@ -1479,6 +1479,11 @@
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
     },
     {
+      "staker": "SP17R9Z60M9S24ZJ1WPKVMMDTNP0WCWBF8MJVMBXM",
+      "ustx": "7520000000",
+      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
+    },
+    {
       "staker": "SP2R55AB4J3C3VAB5WTPT4WFJSXPKA405FZNW9851",
       "ustx": "7500000000",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
@@ -1511,11 +1516,6 @@
     {
       "staker": "SP25WZB1S1Z3YGK7EGC5Z15CXEBMQG8ZZBC8AFFBE",
       "ustx": "7000000000",
-      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
-    },
-    {
-      "staker": "SP17R9Z60M9S24ZJ1WPKVMMDTNP0WCWBF8MJVMBXM",
-      "ustx": "6980000000",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
     },
     {
@@ -3900,6 +3900,11 @@
     },
     {
       "staker": "SP4N7T6SQEVTVEGT5W12YE27T9HGS6ZRTYB6YVZ8",
+      "ustx": "600000000",
+      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
+    },
+    {
+      "staker": "SPJ1GNMG7A01G1VS7DEVCTKBWVNSKHB74XQHE20G",
       "ustx": "600000000",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-3"
     },
