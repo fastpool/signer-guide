@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:00:59.082Z",
+  "generatedAt": "2026-12-18T22:53:25.133Z",
   "cycle": 149,
   "blocks": 50,
   "slots": 4000,
@@ -25,16 +25,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:37.093Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -55,16 +55,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:37.093Z"
+        "observedAt": "2026-12-18T22:46:41.058Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -85,16 +85,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:43.086Z"
+        "observedAt": "2026-12-18T22:46:33.675Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "participationRate": 0.96,
+        "degradationRate": 0.04,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 47,
+        "rejectedCount": 1,
+        "preCommitRate": 0.94
       }
     },
     {
@@ -115,11 +115,11 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:38.428Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
-        "degradationRate": 0.04,
+        "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
         "acceptedCount": 48,
@@ -147,16 +147,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:37.093Z"
+        "observedAt": "2026-12-18T22:46:35.153Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -177,16 +177,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:40.635Z"
+        "observedAt": "2026-12-18T22:46:41.058Z"
       },
       "behaviour": {
-        "participationRate": 0.98,
-        "degradationRate": 0.02,
-        "signedCount": 49,
-        "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "participationRate": 0.96,
+        "degradationRate": 0.06,
+        "signedCount": 48,
+        "missedCount": 2,
+        "acceptedCount": 46,
+        "rejectedCount": 2,
+        "preCommitRate": 0.92
       }
     },
     {
@@ -207,16 +207,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:41.976Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -237,15 +237,15 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:39.885Z"
+        "observedAt": "2026-12-18T22:46:42.870Z"
       },
       "behaviour": {
-        "participationRate": 0.96,
-        "degradationRate": 0.04,
-        "signedCount": 48,
-        "missedCount": 2,
+        "participationRate": 0.98,
+        "degradationRate": 0.02,
+        "signedCount": 49,
+        "missedCount": 1,
         "acceptedCount": 48,
-        "rejectedCount": 0,
+        "rejectedCount": 1,
         "preCommitRate": 0.96
       }
     },
@@ -265,15 +265,15 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:39.885Z"
+        "observedAt": "2026-12-18T22:46:40.045Z"
       },
       "behaviour": {
-        "participationRate": 0.96,
-        "degradationRate": 0.04,
-        "signedCount": 48,
-        "missedCount": 2,
+        "participationRate": 0.98,
+        "degradationRate": 0.02,
+        "signedCount": 49,
+        "missedCount": 1,
         "acceptedCount": 48,
-        "rejectedCount": 0,
+        "rejectedCount": 1,
         "preCommitRate": 0.96
       }
     },
@@ -295,16 +295,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:40.635Z"
+        "observedAt": "2026-12-18T22:46:41.058Z"
       },
       "behaviour": {
         "participationRate": 0.96,
         "degradationRate": 0.04,
         "signedCount": 48,
         "missedCount": 2,
-        "acceptedCount": 48,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 47,
+        "rejectedCount": 1,
+        "preCommitRate": 0.94
       }
     },
     {
@@ -325,16 +325,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:39.885Z"
+        "observedAt": "2026-12-18T22:46:40.045Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -355,16 +355,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:43.086Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -385,16 +385,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:43.086Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -415,16 +415,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:35.612Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -443,16 +443,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:35.612Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -473,16 +473,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:38.428Z"
+        "observedAt": "2026-12-18T22:46:40.045Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -501,16 +501,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:39.885Z"
+        "observedAt": "2026-12-18T22:46:30.659Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -529,16 +529,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:43.086Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -558,15 +558,15 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:37.093Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
-        "participationRate": 0.94,
-        "degradationRate": 0.06,
-        "signedCount": 47,
-        "missedCount": 3,
-        "acceptedCount": 47,
-        "rejectedCount": 0,
+        "participationRate": 0.98,
+        "degradationRate": 0.02,
+        "signedCount": 49,
+        "missedCount": 1,
+        "acceptedCount": 48,
+        "rejectedCount": 1,
         "preCommitRate": 0.96
       }
     },
@@ -586,16 +586,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:43.086Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -614,16 +614,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:38.428Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -645,16 +645,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:38.428Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -674,16 +674,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:53.892Z"
+        "observedAt": "2026-12-18T22:47:09.453Z"
       },
       "behaviour": {
-        "participationRate": 0.86,
+        "participationRate": 0.9,
         "degradationRate": 0.94,
-        "signedCount": 43,
-        "missedCount": 7,
-        "acceptedCount": 3,
-        "rejectedCount": 40,
-        "preCommitRate": 0.1
+        "signedCount": 45,
+        "missedCount": 5,
+        "acceptedCount": 2,
+        "rejectedCount": 43,
+        "preCommitRate": 0.08
       }
     },
     {
@@ -702,16 +702,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:41.976Z"
+        "observedAt": "2026-12-18T22:46:33.675Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -730,15 +730,15 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:40.635Z"
+        "observedAt": "2026-12-18T22:46:41.058Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
+        "acceptedCount": 48,
+        "rejectedCount": 1,
         "preCommitRate": 0.98
       }
     },
@@ -758,16 +758,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:39.885Z"
+        "observedAt": "2026-12-18T22:46:40.045Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -786,16 +786,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:39.885Z"
+        "observedAt": "2026-12-18T22:46:41.058Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -815,16 +815,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:38.428Z"
+        "observedAt": "2026-12-18T22:46:41.058Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -843,16 +843,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:39.885Z"
+        "observedAt": "2026-12-18T22:46:41.058Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -871,16 +871,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:43.086Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -899,16 +899,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:40.635Z"
+        "observedAt": "2026-12-18T22:46:33.675Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -927,16 +927,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:41.976Z"
+        "observedAt": "2026-12-18T22:46:33.675Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -955,16 +955,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:40.635Z"
+        "observedAt": "2026-12-18T22:46:41.058Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -983,16 +983,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:33.637Z"
+        "observedAt": "2026-12-18T22:46:35.153Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 1
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.98
       }
     },
     {
@@ -1011,16 +1011,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:43.086Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -1041,16 +1041,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:40.635Z"
+        "observedAt": "2026-12-18T22:46:41.058Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
@@ -1069,16 +1069,16 @@
       "version": {
         "local": 2,
         "active": 2,
-        "observedAt": "2026-12-18T18:56:43.871Z"
+        "observedAt": "2026-12-18T22:46:38.161Z"
       },
       "behaviour": {
         "participationRate": 0.98,
         "degradationRate": 0.02,
         "signedCount": 49,
         "missedCount": 1,
-        "acceptedCount": 49,
-        "rejectedCount": 0,
-        "preCommitRate": 0.98
+        "acceptedCount": 48,
+        "rejectedCount": 1,
+        "preCommitRate": 0.96
       }
     },
     {
