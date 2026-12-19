@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:24:33.860Z",
+  "generatedAt": "2026-12-19T15:30:39.457Z",
   "cycle": 149,
   "standardisedWith": "clarinet 3.26.0",
   "signers": [
@@ -932,9 +932,9 @@
       "feeChangeNotice": null,
       "feeExemption": null,
       "undistributedSats": null,
-      "unclaimedFromPoxSats": "1973250",
-      "unclaimedFromCycle": 148,
-      "earnedFeesSats": "0",
+      "unclaimedFromPoxSats": "508204",
+      "unclaimedFromCycle": 149,
+      "earnedFeesSats": "1465046",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr pox-addr))",
         "openToAnyone": null,
