@@ -5,6 +5,29 @@
   ],
   "cycles": [
     {
+      "cycle": 151,
+      "ustx": {
+        "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs": "26146124223325"
+      },
+      "memberCount": 21,
+      "membersAddUp": true,
+      "walks": 0,
+      "walkedAt": "2026-12-21T15:44:30.370Z",
+      "walkedUstx": "26146124223325",
+      "fileFinal": false,
+      "cycleFinal": false,
+      "bondUstx": {
+        "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs": {
+          "1": "465425303325",
+          "2": "1336920000",
+          "3": "13764611000000",
+          "4": "11914751000000"
+        }
+      },
+      "eventsWalked": true,
+      "membersFrom": "events"
+    },
+    {
       "cycle": 150,
       "ustx": {
         "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs": "26146124223325"
@@ -17,7 +40,7 @@
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
-      "cycleFinal": false,
+      "cycleFinal": true,
       "bondUstx": {
         "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs": {
           "1": "465425303325",
@@ -39,7 +62,7 @@
       "walkedUstx": "26146124223325",
       "eventsWalked": true,
       "membersFrom": "events",
-      "fileFinal": false,
+      "fileFinal": true,
       "cycleFinal": true,
       "bondUstx": {
         "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs": {
@@ -209,6 +232,6 @@
       "bondUstx": {}
     }
   ],
-  "currentCycle": 149,
-  "generatedAt": "2026-12-21T05:53:44.166Z"
+  "currentCycle": 150,
+  "generatedAt": "2026-12-21T15:44:30.579Z"
 }

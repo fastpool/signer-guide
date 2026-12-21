@@ -5,6 +5,22 @@
   ],
   "cycles": [
     {
+      "cycle": 151,
+      "ustx": {
+        "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.signer-manager-infstones-v1": "0"
+      },
+      "memberCount": 0,
+      "membersAddUp": true,
+      "walks": 0,
+      "walkedAt": "2026-12-21T15:44:30.370Z",
+      "walkedUstx": "0",
+      "fileFinal": false,
+      "cycleFinal": false,
+      "bondUstx": {},
+      "eventsWalked": true,
+      "membersFrom": "events"
+    },
+    {
       "cycle": 150,
       "ustx": {
         "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.signer-manager-infstones-v1": "11499999999999"
@@ -17,7 +33,7 @@
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
-      "cycleFinal": false,
+      "cycleFinal": true,
       "bondUstx": {}
     },
     {
@@ -32,7 +48,7 @@
       "walkedUstx": "11499999999999",
       "eventsWalked": true,
       "membersFrom": "events",
-      "fileFinal": false,
+      "fileFinal": true,
       "cycleFinal": true,
       "bondUstx": {}
     },
@@ -165,6 +181,6 @@
       "bondUstx": {}
     }
   ],
-  "currentCycle": 149,
-  "generatedAt": "2026-12-21T05:53:44.217Z"
+  "currentCycle": 150,
+  "generatedAt": "2026-12-21T15:44:30.650Z"
 }

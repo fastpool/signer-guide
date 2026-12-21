@@ -2,15 +2,26 @@
   "signerKey": "024f164c6e73df283d34d7d9cc86553a82dce76045ba7dfbf4de0004f89eabb8e0",
   "cycles": [
     {
-      "cycle": 149,
-      "accepted": 115845,
-      "rejected": 1411,
-      "missed": 1570,
-      "responseMs": 7299,
-      "lastSeen": "2026-12-21T05:53:29.479Z",
+      "cycle": 150,
+      "accepted": 2437,
+      "rejected": 22,
+      "missed": 63,
+      "responseMs": 5228,
+      "lastSeen": "2026-12-21T15:44:25.172Z",
       "weight": 8,
       "weightPercent": 0.2,
       "final": false
+    },
+    {
+      "cycle": 149,
+      "accepted": 117113,
+      "rejected": 1428,
+      "missed": 1601,
+      "responseMs": 7302,
+      "lastSeen": "2026-12-21T10:02:41.871Z",
+      "weight": 8,
+      "weightPercent": 0.2,
+      "final": true
     },
     {
       "cycle": 148,
