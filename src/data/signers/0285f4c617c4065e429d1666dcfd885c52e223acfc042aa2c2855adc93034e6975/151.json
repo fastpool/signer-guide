@@ -199,6 +199,11 @@
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
     },
     {
+      "staker": "SP374DSW0WMSNT5D43XYADMZE34EMY65BKNN7F3ZW",
+      "ustx": "111170071111",
+      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
+    },
+    {
       "staker": "SP1CK9Q2423YYJ4EJR9T0Q2STF2B2TWVHQM79B75A",
       "ustx": "110712000000",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
@@ -241,11 +246,6 @@
     {
       "staker": "SP2Q1SZSETS27AZ9FE0BH6C6B7MVC25E4N6C2VE7D",
       "ustx": "100165000000",
-      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
-    },
-    {
-      "staker": "SP374DSW0WMSNT5D43XYADMZE34EMY65BKNN7F3ZW",
-      "ustx": "100017710001",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
     },
     {
@@ -795,6 +795,11 @@
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
     },
     {
+      "staker": "SP3PGA3RGZR5TJPXBZ826XKP448TNN1KGRPKN9FPD",
+      "ustx": "22750000000",
+      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
+    },
+    {
       "staker": "SPNG2HD57Q6EMMJHCCX31VKP5HPPVNKFMQ95F3PN",
       "ustx": "22495000000",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
@@ -847,11 +852,6 @@
     {
       "staker": "SP1HVZYQHXV3N6NP48Q95HMTQYMQMTRM445R709MA",
       "ustx": "21221000000",
-      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
-    },
-    {
-      "staker": "SP3PGA3RGZR5TJPXBZ826XKP448TNN1KGRPKN9FPD",
-      "ustx": "21005000000",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
     },
     {
@@ -1897,11 +1897,6 @@
     {
       "staker": "SPJX0R6AR9EEJQEMBRN3AYSJ1G5EH04WXANG2ZPQ",
       "ustx": "6000020341",
-      "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
-    },
-    {
-      "staker": "SP1QJDCZ0J9NRPPPZ9186GGBFQZEZM86VKCE19D4T",
-      "ustx": "6000000000",
       "contractId": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2"
     },
     {

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T11:46:27.619Z",
+  "generatedAt": "2026-12-22T19:27:04.845Z",
   "cycle": 150,
-  "burnHeight": 981170,
+  "burnHeight": 981213,
   "firstBondPeriodCycle": 141,
   "gapCycles": 2,
   "lengthCycles": 12,
@@ -69,13 +69,118 @@
     "startBurnHeight": 983150,
     "started": false,
     "registrationClosed": false,
-    "setUp": false,
-    "targetRate": null,
-    "stxValueRatio": null,
-    "minUstxRatio": null,
-    "allowlistedSats": "0",
-    "registeredSats": "0",
+    "setUp": true,
+    "targetRate": 300,
+    "stxValueRatio": "248530",
+    "minUstxRatio": 500,
+    "allowlistedSats": "53500450000",
+    "registeredSats": "50000",
     "allowlistComplete": true,
-    "stakers": []
+    "stakers": [
+      {
+        "staker": "SM384ENFYR228ADMGQMXFKQPNJR4B25TD4VAHPE37",
+        "maxSats": "25000000000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SMYTSG28RHQQSEAJ133AMP0MFGFY6JB47JP66KFP",
+        "maxSats": "25000000000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stbtc-staker-bond-5-v2",
+        "maxSats": "2500000000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.sbtc-bond-staker-v1-5",
+        "maxSats": "1000000000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SM13PTGJ3A84BBJ3Z212HKPHSVCFMCTAFX12WMSCT",
+        "maxSats": "50000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SM2J0Z9C4QW5X4DXBAPECM838Z04CJ0JW4WCTYHCB",
+        "maxSats": "50000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SM310JBTB2GHVKCMDRD0GVWQJ4DYHT0CCPZ7YDVHM",
+        "maxSats": "50000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SM3HE96YRPH78BG1HY1V1HA8TSDJZXT672FZ7VTW1",
+        "maxSats": "50000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SM4EGRH1P6JCHJ6MQ2B87T2YMV7RHPVZWDNWHBDN",
+        "maxSats": "50000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SMDWNBMV74B17R2981PN6DWYYZENQD6NM7P84C2G",
+        "maxSats": "50000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SP21MW3XD8JBH1ZMAZ0F4M51ZXPD3PQ00KGYAPJ6D",
+        "maxSats": "50000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SP26V1FRVFDDEY05YJVMA9GH7G3AWWSVRGTXT559Z",
+        "maxSats": "50000",
+        "registeredSats": "0",
+        "amountUstx": null,
+        "isL1Lock": null,
+        "signer": null
+      },
+      {
+        "staker": "SP29072JNRTVXVH8S0ZS681PA38ZKD8PC3RFAD5EQ",
+        "maxSats": "50000",
+        "registeredSats": "50000",
+        "amountUstx": "6213250",
+        "isL1Lock": true,
+        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
+      }
+    ]
   }
 }
