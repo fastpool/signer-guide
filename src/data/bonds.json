@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T15:52:32.140Z",
+  "generatedAt": "2026-12-23T21:24:37.790Z",
   "cycle": 150,
-  "burnHeight": 981322,
+  "burnHeight": 981348,
   "firstBondPeriodCycle": 141,
   "gapCycles": 2,
   "lengthCycles": 12,
@@ -74,7 +74,7 @@
     "stxValueRatio": "248530",
     "minUstxRatio": 500,
     "allowlistedSats": "53500450000",
-    "registeredSats": "250000",
+    "registeredSats": "300000",
     "allowlistComplete": true,
     "stakers": [
       {
@@ -128,10 +128,10 @@
       {
         "staker": "SM310JBTB2GHVKCMDRD0GVWQJ4DYHT0CCPZ7YDVHM",
         "maxSats": "50000",
-        "registeredSats": "0",
-        "amountUstx": null,
-        "isL1Lock": null,
-        "signer": null
+        "registeredSats": "50000",
+        "amountUstx": "8000000",
+        "isL1Lock": true,
+        "signer": "SP3RX8RME63CY63G5WZ8XQWZNTYNETYJESQKE071E.stacks-labs"
       },
       {
         "staker": "SM3HE96YRPH78BG1HY1V1HA8TSDJZXT672FZ7VTW1",
