@@ -88,6 +88,11 @@
       "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer"
     },
     {
+      "staker": "SP20KN42AACFTQ8WEN6S75PABF9V6MM0FQNYWSYR4",
+      "ustx": "4872509103",
+      "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-sbtc-signer"
+    },
+    {
       "staker": "SP4FWJSAFVCRX1R2C6K6BYJ2N2PK6JSY8THWEJ3T",
       "ustx": "4445692316",
       "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-stx-signer"
@@ -95,11 +100,6 @@
     {
       "staker": "SP1ENQJZBQ6SK4XJZCRW2BZFE87WEPJ64W9KP4VWF",
       "ustx": "3210000000",
-      "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-sbtc-signer"
-    },
-    {
-      "staker": "SP20KN42AACFTQ8WEN6S75PABF9V6MM0FQNYWSYR4",
-      "ustx": "3036948212",
       "contractId": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.juice-pool-sbtc-signer"
     },
     {
