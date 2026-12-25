@@ -7,13 +7,13 @@
     {
       "cycle": 151,
       "ustx": {
-        "SP3ZA8J49HPS7M3KD7EB01Y0ZAJS7VJS2NG87MDGN.planbetter-signer-manager": "1357859825346"
+        "SP3ZA8J49HPS7M3KD7EB01Y0ZAJS7VJS2NG87MDGN.planbetter-signer-manager": "1382859825346"
       },
-      "memberCount": 82,
+      "memberCount": 83,
       "membersAddUp": true,
       "walks": 0,
-      "walkedAt": "2026-12-23T21:24:40.879Z",
-      "walkedUstx": "1357859825346",
+      "walkedAt": "2026-12-25T17:51:33.131Z",
+      "walkedUstx": "1382859825346",
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
@@ -182,5 +182,5 @@
     }
   ],
   "currentCycle": 150,
-  "generatedAt": "2026-12-25T10:47:18.810Z"
+  "generatedAt": "2026-12-25T17:51:33.204Z"
 }
