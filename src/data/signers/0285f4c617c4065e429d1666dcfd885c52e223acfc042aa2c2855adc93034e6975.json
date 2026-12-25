@@ -9,13 +9,13 @@
       "cycle": 151,
       "ustx": {
         "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.signer-manager-xverse-v1": "0",
-        "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2": "24199305175015"
+        "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-2": "24199805175015"
       },
       "memberCount": 1103,
       "membersAddUp": true,
       "walks": 0,
-      "walkedAt": "2026-12-25T10:47:18.726Z",
-      "walkedUstx": "24199305175015",
+      "walkedAt": "2026-12-25T23:03:51.305Z",
+      "walkedUstx": "24199805175015",
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
@@ -233,5 +233,5 @@
     }
   ],
   "currentCycle": 150,
-  "generatedAt": "2026-12-25T17:51:33.375Z"
+  "generatedAt": "2026-12-25T23:03:51.863Z"
 }
