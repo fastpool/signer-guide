@@ -7,13 +7,13 @@
     {
       "cycle": 151,
       "ustx": {
-        "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.native-pool-signer-manager": "50838894031478"
+        "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.native-pool-signer-manager": "50850619031478"
       },
-      "memberCount": 185,
+      "memberCount": 186,
       "membersAddUp": true,
       "walks": 0,
-      "walkedAt": "2026-12-25T10:47:18.726Z",
-      "walkedUstx": "50838894031478",
+      "walkedAt": "2026-12-26T20:58:54.037Z",
+      "walkedUstx": "50850619031478",
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
@@ -182,5 +182,5 @@
     }
   ],
   "currentCycle": 150,
-  "generatedAt": "2026-12-26T16:30:59.287Z"
+  "generatedAt": "2026-12-26T20:58:54.358Z"
 }
