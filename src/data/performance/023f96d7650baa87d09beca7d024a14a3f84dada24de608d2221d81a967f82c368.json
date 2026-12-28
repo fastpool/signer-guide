@@ -3,11 +3,11 @@
   "cycles": [
     {
       "cycle": 150,
-      "accepted": 62463,
-      "rejected": 8765,
-      "missed": 66093,
-      "responseMs": 10582,
-      "lastSeen": "2026-12-28T09:57:13.104Z",
+      "accepted": 66022,
+      "rejected": 9165,
+      "missed": 69654,
+      "responseMs": 11002,
+      "lastSeen": "2026-12-28T20:54:30.353Z",
       "weight": 11,
       "weightPercent": 0.275,
       "final": false
