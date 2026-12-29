@@ -7,7 +7,7 @@
     {
       "cycle": 151,
       "ustx": {
-        "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.native-pool-signer-manager": "50854714985996"
+        "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.native-pool-signer-manager": "50854705655996"
       },
       "memberCount": 189,
       "membersAddUp": true,
@@ -17,8 +17,7 @@
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
-      "cycleFinal": false,
-      "bondUstx": {}
+      "cycleFinal": false
     },
     {
       "cycle": 150,
@@ -182,5 +181,5 @@
     }
   ],
   "currentCycle": 150,
-  "generatedAt": "2026-12-29T03:46:47.598Z"
+  "generatedAt": "2026-12-29T12:46:24.604Z"
 }

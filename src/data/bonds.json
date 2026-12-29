@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T03:46:42.208Z",
+  "generatedAt": "2026-12-29T12:46:19.125Z",
   "cycle": 150,
-  "burnHeight": 982101,
+  "burnHeight": 982166,
   "firstBondPeriodCycle": 141,
   "gapCycles": 2,
   "lengthCycles": 12,
@@ -74,7 +74,7 @@
     "stxValueRatio": "248530",
     "minUstxRatio": 500,
     "allowlistedSats": "53500450000",
-    "registeredSats": "50000300000",
+    "registeredSats": "52500300000",
     "allowlistComplete": true,
     "stakers": [
       {
@@ -96,10 +96,10 @@
       {
         "staker": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stbtc-staker-bond-5-v2",
         "maxSats": "2500000000",
-        "registeredSats": "0",
-        "amountUstx": null,
-        "isL1Lock": null,
-        "signer": null
+        "registeredSats": "2500000000",
+        "amountUstx": "310662500000",
+        "isL1Lock": false,
+        "signer": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.signer-manager-bond-5-v2"
       },
       {
         "staker": "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.sbtc-bond-staker-v1-5",

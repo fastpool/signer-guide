@@ -7,7 +7,7 @@
     {
       "cycle": 151,
       "ustx": {
-        "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager": "73695739174588"
+        "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager": "73711376174588"
       },
       "memberCount": 421,
       "membersAddUp": true,
@@ -17,12 +17,7 @@
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
-      "cycleFinal": false,
-      "bondUstx": {
-        "SPMPMA1V6P430M8C91QS1G9XJ95S59JS1TZFZ4Q4.fastpool-max500-signer-manager": {
-          "1": "77461646805"
-        }
-      }
+      "cycleFinal": false
     },
     {
       "cycle": 150,
@@ -218,5 +213,5 @@
     }
   ],
   "currentCycle": 150,
-  "generatedAt": "2026-12-29T03:46:47.687Z"
+  "generatedAt": "2026-12-29T12:46:24.744Z"
 }

@@ -7,7 +7,7 @@
     {
       "cycle": 151,
       "ustx": {
-        "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-1": "24587767945145"
+        "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-1": "24607767945145"
       },
       "memberCount": 756,
       "membersAddUp": true,
@@ -17,12 +17,7 @@
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
-      "cycleFinal": false,
-      "bondUstx": {
-        "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-1": {
-          "3": "68815000003"
-        }
-      }
+      "cycleFinal": false
     },
     {
       "cycle": 150,
@@ -202,5 +197,5 @@
     }
   ],
   "currentCycle": 150,
-  "generatedAt": "2026-12-29T03:46:47.674Z"
+  "generatedAt": "2026-12-29T12:46:24.734Z"
 }
