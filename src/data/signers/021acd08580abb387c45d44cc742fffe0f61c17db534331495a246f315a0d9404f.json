@@ -12,12 +12,17 @@
       "memberCount": 756,
       "membersAddUp": true,
       "walks": 0,
-      "walkedAt": "2026-12-28T20:54:46.652Z",
-      "walkedUstx": "24587767945145",
+      "walkedAt": "2026-12-29T20:51:48.354Z",
+      "walkedUstx": "24607767945145",
       "eventsWalked": true,
       "membersFrom": "events",
       "fileFinal": false,
-      "cycleFinal": false
+      "cycleFinal": false,
+      "bondUstx": {
+        "SP8HK160YD5GHXP69VGA0TC7AQJ1X4CDW3XVERSE.xverse-signer-manager-1": {
+          "3": "68815000003"
+        }
+      }
     },
     {
       "cycle": 150,
@@ -197,5 +202,5 @@
     }
   ],
   "currentCycle": 150,
-  "generatedAt": "2026-12-29T12:46:24.734Z"
+  "generatedAt": "2026-12-29T20:51:48.588Z"
 }
