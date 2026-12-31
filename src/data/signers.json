@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:45:12.285Z",
+  "generatedAt": "2026-12-31T06:45:52.714Z",
   "cycle": 150,
   "standardisedWith": "clarinet 3.26.0",
   "signers": [
@@ -1596,7 +1596,7 @@
       "undistributedSats": "11919136",
       "unclaimedFromPoxSats": "0",
       "unclaimedFromCycle": 150,
-      "earnedFeesSats": "1291887",
+      "earnedFeesSats": "0",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr (get pox-addr pox-addr)))",
         "openToAnyone": null,
@@ -1626,7 +1626,7 @@
       "undistributedSats": "11460930",
       "unclaimedFromPoxSats": "0",
       "unclaimedFromCycle": 150,
-      "earnedFeesSats": "1625683",
+      "earnedFeesSats": "0",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr (get pox-addr pox-addr)))",
         "openToAnyone": null,
@@ -1656,7 +1656,7 @@
       "undistributedSats": "9330553",
       "unclaimedFromPoxSats": "0",
       "unclaimedFromCycle": 150,
-      "earnedFeesSats": "1327575",
+      "earnedFeesSats": "0",
       "evidence": {
         "bitcoinRewards": "(try! (check-pox-addr (get pox-addr pox-addr)))",
         "openToAnyone": null,
